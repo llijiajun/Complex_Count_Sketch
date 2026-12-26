@@ -127,5 +127,6 @@ if __name__ == "__main__":
             kb = w * d * 16 / 1024 + extra_kb
             print(f"{name:9s} {cfg:30s} {w:7d} {d:3d} {kb:7.0f} "
                   f"{np.median(ratios):7.2f}[{min(ratios):.2f},{max(ratios):.2f}] "
+                  f"batch_ratios={[round(r, 4) for r in ratios]} "
                   f"{fail:6.3f} {p95:10.2e}", flush=True)
     print("EXP20_DONE")

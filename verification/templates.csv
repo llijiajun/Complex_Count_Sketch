@@ -1,0 +1,100 @@
+﻿query,distinct base table name tokens,customer,item,inventory item,tables,key columns
+1,4,1,0,0,customer date_dim store store_returns,sr_customer_sk
+2,3,0,0,0,catalog_sales date_dim web_sales,
+3,3,0,1,0,date_dim item store_sales,ss_item_sk
+4,5,3,0,0,catalog_sales customer date_dim store_sales web_sales,ss_customer_sk cs_bill_customer_sk ws_bill_customer_sk
+5,10,0,2,0,catalog_page catalog_returns catalog_sales date_dim store store_returns store_sales web_returns web_sales web_site,wr_item_sk ws_item_sk
+6,5,1,1,0,customer customer_address date_dim item store_sales,ss_customer_sk ss_item_sk
+7,5,0,1,0,customer_demographics date_dim item promotion store_sales,ss_item_sk
+8,5,0,0,0,customer customer_address date_dim store store_sales,
+9,2,0,0,0,reason store_sales,
+10,7,3,0,0,catalog_sales customer customer_address customer_demographics date_dim store_sales web_sales,ss_customer_sk cs_ship_customer_sk ws_bill_customer_sk
+11,4,2,0,0,customer date_dim store_sales web_sales,ss_customer_sk ws_bill_customer_sk
+12,3,0,1,0,date_dim item web_sales,ws_item_sk
+13,6,0,0,0,customer_address customer_demographics date_dim household_demographics store store_sales,
+14,6,0,3,0,catalog_sales date_dim item store store_sales web_sales,ss_item_sk cs_item_sk ws_item_sk
+15,4,1,0,0,catalog_sales customer customer_address date_dim,cs_bill_customer_sk
+16,5,0,0,0,call_center catalog_returns catalog_sales customer_address date_dim,
+17,6,3,3,0,catalog_sales date_dim item store store_returns store_sales,ss_customer_sk ss_item_sk cs_bill_customer_sk cs_item_sk sr_customer_sk sr_item_sk
+18,6,1,1,0,catalog_sales customer customer_address customer_demographics date_dim item,cs_bill_customer_sk cs_item_sk
+19,6,1,1,0,customer customer_address date_dim item store store_sales,ss_customer_sk ss_item_sk
+20,3,0,1,0,catalog_sales date_dim item,cs_item_sk
+21,4,0,0,1,date_dim inventory item warehouse,
+22,3,0,0,1,date_dim inventory item,
+23,6,3,3,0,catalog_sales customer date_dim item store_sales web_sales,ss_customer_sk ss_item_sk cs_bill_customer_sk cs_item_sk ws_bill_customer_sk ws_item_sk
+24,6,1,2,0,customer customer_address item store store_returns store_sales,ss_customer_sk ss_item_sk sr_item_sk
+25,6,3,3,0,catalog_sales date_dim item store store_returns store_sales,ss_customer_sk ss_item_sk cs_bill_customer_sk cs_item_sk sr_customer_sk sr_item_sk
+26,5,0,1,0,catalog_sales customer_demographics date_dim item promotion,cs_item_sk
+27,5,0,1,0,customer_demographics date_dim item store store_sales,ss_item_sk
+28,1,0,0,0,store_sales,
+29,6,3,3,0,catalog_sales date_dim item store store_returns store_sales,ss_customer_sk ss_item_sk cs_bill_customer_sk cs_item_sk sr_customer_sk sr_item_sk
+30,4,1,0,0,customer customer_address date_dim web_returns,wr_returning_customer_sk
+31,4,0,0,0,customer_address date_dim store_sales web_sales,
+32,3,0,1,0,catalog_sales date_dim item,cs_item_sk
+33,6,0,3,0,catalog_sales customer_address date_dim item store_sales web_sales,ss_item_sk cs_item_sk ws_item_sk
+34,5,1,0,0,customer date_dim household_demographics store store_sales,ss_customer_sk
+35,7,3,0,0,catalog_sales customer customer_address customer_demographics date_dim store_sales web_sales,ss_customer_sk cs_ship_customer_sk ws_bill_customer_sk
+36,4,0,1,0,date_dim item store store_sales,ss_item_sk
+37,4,0,1,1,catalog_sales date_dim inventory item,cs_item_sk
+38,5,3,0,0,catalog_sales customer date_dim store_sales web_sales,ss_customer_sk cs_bill_customer_sk ws_bill_customer_sk
+39,4,0,0,1,date_dim inventory item warehouse,
+40,5,0,2,0,catalog_returns catalog_sales date_dim item warehouse,cs_item_sk cr_item_sk
+41,1,0,0,0,item,
+42,3,0,1,0,date_dim item store_sales,ss_item_sk
+43,3,0,0,0,date_dim store store_sales,
+44,2,0,1,0,item store_sales,ss_item_sk
+45,5,1,1,0,customer customer_address date_dim item web_sales,ws_bill_customer_sk ws_item_sk
+46,6,1,0,0,customer customer_address date_dim household_demographics store store_sales,ss_customer_sk
+47,4,0,1,0,date_dim item store store_sales,ss_item_sk
+48,5,0,0,0,customer_address customer_demographics date_dim store store_sales,
+49,9,0,6,0,catalog_returns catalog_sales date_dim item store store_returns store_sales web_returns web_sales,ss_item_sk cs_item_sk cr_item_sk wr_item_sk ws_item_sk sr_item_sk
+50,4,2,2,0,date_dim store store_returns store_sales,ss_customer_sk ss_item_sk sr_customer_sk sr_item_sk
+51,4,0,2,0,date_dim store store_sales web_sales,ss_item_sk ws_item_sk
+52,3,0,1,0,date_dim item store_sales,ss_item_sk
+53,4,0,1,0,date_dim item store store_sales,ss_item_sk
+54,8,3,2,0,catalog_sales customer customer_address date_dim item store store_sales web_sales,ss_customer_sk cs_bill_customer_sk cs_item_sk ws_bill_customer_sk ws_item_sk
+55,3,0,1,0,date_dim item store_sales,ss_item_sk
+56,6,0,3,0,catalog_sales customer_address date_dim item store_sales web_sales,ss_item_sk cs_item_sk ws_item_sk
+57,4,0,1,0,call_center catalog_sales date_dim item,cs_item_sk
+58,5,0,3,0,catalog_sales date_dim item store_sales web_sales,ss_item_sk cs_item_sk ws_item_sk
+59,3,0,0,0,date_dim store store_sales,
+60,6,0,3,0,catalog_sales customer_address date_dim item store_sales web_sales,ss_item_sk cs_item_sk ws_item_sk
+61,7,1,1,0,customer customer_address date_dim item promotion store store_sales,ss_customer_sk ss_item_sk
+62,5,0,0,0,date_dim ship_mode warehouse web_sales web_site,
+63,4,0,1,0,date_dim item store store_sales,ss_item_sk
+64,13,1,4,0,catalog_returns catalog_sales customer customer_address customer_demographics date_dim household_demographics income_band item promotion store store_returns store_sales,ss_customer_sk ss_item_sk cs_item_sk cr_item_sk sr_item_sk
+65,4,0,1,0,date_dim item store store_sales,ss_item_sk
+66,6,0,0,0,catalog_sales date_dim ship_mode time_dim warehouse web_sales,
+67,4,0,1,0,date_dim item store store_sales,ss_item_sk
+68,6,1,0,0,customer customer_address date_dim household_demographics store store_sales,ss_customer_sk
+69,7,3,0,0,catalog_sales customer customer_address customer_demographics date_dim store_sales web_sales,ss_customer_sk cs_ship_customer_sk ws_bill_customer_sk
+70,3,0,0,0,date_dim store store_sales,
+71,6,0,3,0,catalog_sales date_dim item store_sales time_dim web_sales,ss_item_sk cs_item_sk ws_item_sk
+72,9,0,2,1,catalog_returns catalog_sales customer_demographics date_dim household_demographics inventory item promotion warehouse,cs_item_sk cr_item_sk
+73,5,1,0,0,customer date_dim household_demographics store store_sales,ss_customer_sk
+74,4,2,0,0,customer date_dim store_sales web_sales,ss_customer_sk ws_bill_customer_sk
+75,8,0,6,0,catalog_returns catalog_sales date_dim item store_returns store_sales web_returns web_sales,ss_item_sk cs_item_sk cr_item_sk wr_item_sk ws_item_sk sr_item_sk
+76,6,1,3,0,catalog_sales date_dim item store store_sales web_sales,ss_item_sk cs_item_sk ws_ship_customer_sk ws_item_sk
+77,9,0,0,0,catalog_returns catalog_sales date_dim store store_returns store_sales web_page web_returns web_sales,
+78,7,3,6,0,catalog_returns catalog_sales date_dim store_returns store_sales web_returns web_sales,ss_customer_sk ss_item_sk cs_bill_customer_sk cs_item_sk cr_item_sk wr_item_sk ws_bill_customer_sk ws_item_sk sr_item_sk
+79,5,1,0,0,customer date_dim household_demographics store store_sales,ss_customer_sk
+80,12,0,6,0,catalog_page catalog_returns catalog_sales date_dim item promotion store store_returns store_sales web_returns web_sales web_site,ss_item_sk cs_item_sk cr_item_sk wr_item_sk ws_item_sk sr_item_sk
+81,4,1,0,0,catalog_returns customer customer_address date_dim,cr_returning_customer_sk
+82,4,0,1,1,date_dim inventory item store_sales,ss_item_sk
+83,5,0,3,0,catalog_returns date_dim item store_returns web_returns,cr_item_sk wr_item_sk sr_item_sk
+84,6,0,0,0,customer customer_address customer_demographics household_demographics income_band store_returns,
+85,7,0,2,0,customer_address customer_demographics date_dim reason web_page web_returns web_sales,wr_item_sk ws_item_sk
+86,3,0,1,0,date_dim item web_sales,ws_item_sk
+87,5,3,0,0,catalog_sales customer date_dim store_sales web_sales,ss_customer_sk cs_bill_customer_sk ws_bill_customer_sk
+88,4,0,0,0,household_demographics store store_sales time_dim,
+89,4,0,1,0,date_dim item store store_sales,ss_item_sk
+90,4,0,0,0,household_demographics time_dim web_page web_sales,
+91,7,1,0,0,call_center catalog_returns customer customer_address customer_demographics date_dim household_demographics,cr_returning_customer_sk
+92,3,0,1,0,date_dim item web_sales,ws_item_sk
+93,3,1,2,0,reason store_returns store_sales,ss_customer_sk ss_item_sk sr_item_sk
+94,5,0,0,0,customer_address date_dim web_returns web_sales web_site,
+95,5,0,0,0,customer_address date_dim web_returns web_sales web_site,
+96,4,0,0,0,household_demographics store store_sales time_dim,
+97,3,2,2,0,catalog_sales date_dim store_sales,ss_customer_sk ss_item_sk cs_bill_customer_sk cs_item_sk
+98,3,0,1,0,date_dim item store_sales,ss_item_sk
+99,5,0,0,0,call_center catalog_sales date_dim ship_mode warehouse,

@@ -63,7 +63,7 @@ with the artifact".
 | Paper item | Script(s) | Registered output |
 |---|---|---|
 | Table 2 (3-star update throughput, equal 4,096 B per column) | `cpp/bench/bench_star_update.cpp` (g++ -O2 -std=c++14 -Icpp/common) | `results/table02_hashbench.txt` |
-| Table 3 (AMS vs CCS, F_p, equal bytes) | `experiments/table03_lpnorm_synth.py` + `experiments/table03_lpnorm_real.py` | `results/table03_lpnorm_synth.txt`, `results/table03_lpnorm_real.txt` |
+| Table 3 (AMS vs CCS, F_p, equal bytes) | `experiments/table03_lpnorm_synth.py` + `experiments/table03_lpnorm_real.py` | `results/table03_lpnorm_synth.txt`, `results/table03_lpnorm_real.txt`, `results/table03_perseed.csv` (per-column per-seed records; each Table 3 cell is the equal-weight mean over that dataset's columns) |
 | Table 4 (sizing rule vs fixed defaults) | `experiments/table04_sizing_fp.py` | `results/table04_sizing_fp.out` |
 | Table 5 (plain / T-MCCS / Fixed20) | `experiments/table05_tmccs.py` (+ `experiments/tmccs_estimators.py`) | `results/table05_tmccs.txt` |
 | Table 6 (3-star at one budget of 256 KB per column; re-registered under the committed protocol, per-family records included) | `experiments/table06_joinsweep.py` | `results/table06_joinsweep.txt`, `results/table06_perfamily.csv` |
@@ -130,6 +130,17 @@ Provenance notes:
   this machine; the update-throughput benchmark varies by roughly ten percent
   across runs with machine state, and every run we did preserves the ordering
   Count Sketch > per-edge > CCS that Table 2 reports.
+
+## Independent verification
+
+`verification/` contains the materials from an independent third-party
+verification pass over the December 2026 manuscript and artifact: the
+reviewer's own implementations, re-computed statistics, and the CSV/log
+evidence behind their findings.  `verification/README.md` maps every file
+to the claim it checks, lists the confirmed results, and records the open
+items (Table 3 aggregation semantics, Table 11 JoinSketch configuration,
+Table 16 real-valued composite) with our responses.  Reading it alongside
+`results/` is the fastest way to audit the artifact.
 
 ## Reproducing a run
 

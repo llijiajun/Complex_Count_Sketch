@@ -1,0 +1,24 @@
+DuckDB 2.0.1
+TPC-DS
+ss_customer_sk (90858, 139)
+sr_customer_sk (86999, 17)
+cs_bill_customer_sk (79641, 90)
+cs_item_sk (18000, 208)
+sr_item_sk (17996, 51)
+cs_bill_customer_sk 801023149
+cs_ship_customer_sk 800384460
+All customer, item, ticket equalities across the three facts, no date filters 197
+template token counts 99 95 24 25
+ml-25m.zip 8b21cfb7eb1706b4ec0aac894368d90acf26ebdfb6aced3ebd4ad5bd1eb9c6aa
+airlines.pq cecbd882816be5936646a75b59416b57240e3be0addc3cc8255449632390d6d2
+Airlines (10000000,)
+ratings D,N,F2,F3,F4,F6,w,KB 162541 25000095 15523632345 57121019253471 1152955806117143721 1117517987282308239309770745 10570 6110.78125
+q(w-1) and q(w) 0.25000551079537253 0.24998157114609265
+ML frequency CV, F6/F3^2 userId 1.7427369502365366 0.3425016165178859
+pair userId userId union 162541 J 1243199075
+ML frequency CV, F6/F3^2 movieId 5.852397165304287 0.013559004113442326
+pair movieId movieId union 62423 J 10883253790
+pair Origin Dest union 370 J 1922584284057
+bridge 313267004619661202
+pair CRSArrTime CRSDepTime union 1442 J 177521585278
+bridge 5090452867660345

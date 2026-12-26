@@ -1,0 +1,25 @@
+UCI ZIP sha256 1851d21603d24c4baa060d4e73ce98a2393effe3d0af68b59e63fb0bd86db509
+[(15844717, datetime.datetime(2016, 6, 1, 2, 0, 17), datetime.datetime(2016, 6, 14, 23, 52, 51), 0)]
+userid 291485 15844717 1 66491
+same histogram as [26] True
+offerid 2158859 15844717 1 59642
+same histogram as [26] True
+countrycode 1 15844717 15844717 15844717
+same histogram as [26] True
+category 271 15844717 15 934537
+same histogram as [26] True
+merchant 703 15844717 2 579924
+same histogram as [26] True
+utcdate 662664 15844717 1 288
+same histogram as [26] True
+rating 2 15844717 705447 15139270
+same histogram as [26] True
+second 662664
+minute 20027
+hour 334
+day 14
+bridge [(12373633311671471,)]
+most frequent categories, number of rows and users [(2726599859193804854, 934537, 24886), (5615176349860625269, 857656, 28153), (17940504657106046265, 769044, 38507), (15725315820657677103, 663774, 13067), (9170595548776719104, 461675, 21677), (761330676359449203, 439706, 11487)]
+top 3 users in intersection 4980 exact join 18772750483
+top 4 users in intersection 1455 exact join 601394560145
+top 5 users in intersection 1313 exact join 787417768252424

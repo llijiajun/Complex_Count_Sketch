@@ -85,6 +85,7 @@ def main():
     ]
     print(f"=== F_p at equal stored bytes (CCS 256x6 complex = 24,576 B vs AMS 3,072 samples of 8 B), "
           f"{T} reps, mean abs rel err ===", flush=True)
+    csv_rows = []
     for name, path in cols:
         raw = open(path, "rb").read()
         arr = np.fromstring(raw, dtype=np.int64, sep=" ")
@@ -94,12 +95,22 @@ def main():
             arr = arr.astype(np.int64)
         U = int(arr.max()) + 1
         f = np.bincount(arr, minlength=U).astype(np.float64)
+        print(f"[{name}] rows={f.sum():.0f} distinct={U} "
+              f"truths: F3={float((f**3).sum()):.6g} F4={float((f**4).sum()):.6g} "
+              f"F5={float((f**5).sum()):.6g}", flush=True)
         for p in (3, 4, 5):
             rng = np.random.default_rng(3300)
             E = np.array([ccs_fp(f, p, 256, 6, rng) for _ in range(T)])
             rng = np.random.default_rng(3400)
             A = np.array([ams_fp(f, p, 3072, rng) for _ in range(T)])
             print(f"{name} p={p}: CCS={E.mean():.3e}  AMS={A.mean():.3e}", flush=True)
+            for t in range(T):
+                csv_rows.append([name, p, t, f"{E[t]:.6g}", f"{A[t]:.6g}"])
+    with open(os.path.join(HERE, "..", "results", "table03_perseed.csv"), "w") as fh:
+        fh.write("column,order,rep,ccs_rel_err,ams_rel_err\n")
+        for row in csv_rows:
+            fh.write(",".join(str(x) for x in row) + "\n")
+    print("wrote table03_perseed.csv", flush=True)
     print("EXP27_DONE", flush=True)
 
 

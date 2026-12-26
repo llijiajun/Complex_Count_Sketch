@@ -1,31 +1,41 @@
 === F_p at equal stored bytes (CCS 256x6 complex = 24,576 B vs AMS 3,072 samples of 8 B), 10 reps, mean abs rel err ===
+[MovieLens userId] rows=25000095 distinct=162542 truths: F3=5.7121e+13 F4=1.15296e+18 F5=3.50147e+22
 MovieLens userId p=3: CCS=1.733e-01  AMS=2.764e-01
 MovieLens userId p=4: CCS=2.672e-01  AMS=4.522e-01
 MovieLens userId p=5: CCS=2.085e-01  AMS=4.823e-01
+[MovieLens movieId] rows=25000095 distinct=209172 truths: F3=1.23253e+16 F4=5.77557e+20 F5=3.26366e+25
 MovieLens movieId p=3: CCS=6.459e-02  AMS=3.219e-02
 MovieLens movieId p=4: CCS=2.276e-01  AMS=4.407e-02
 MovieLens movieId p=5: CCS=3.278e-01  AMS=5.583e-02
-/Users/lijiajun/Desktop/claude_task/CCS/paper_code/experiments/exp27_realfp.py:90: DeprecationWarning: string or file could not be read to its end due to unmatched data; this will raise a ValueError in the future.
+/Users/lijiajun/Desktop/claude_task/CCS/Complex_Count_Sketch/experiments/table03_lpnorm_real.py:91: DeprecationWarning: string or file could not be read to its end due to unmatched data; this will raise a ValueError in the future.
   arr = np.fromstring(raw, dtype=np.int64, sep=" ")
+[Airlines Origin] rows=10000000 distinct=369 truths: F3=6.11152e+17 F4=2.4508e+23 F5=1.10599e+29
 Airlines Origin p=3: CCS=5.006e-02  AMS=1.864e-02
 Airlines Origin p=4: CCS=5.570e-02  AMS=2.337e-02
 Airlines Origin p=5: CCS=5.672e-02  AMS=2.766e-02
+[Airlines Dest] rows=10000000 distinct=368 truths: F3=6.12451e+17 F4=2.45932e+23 F5=1.11115e+29
 Airlines Dest p=3: CCS=4.483e-02  AMS=1.840e-02
 Airlines Dest p=4: CCS=2.942e-02  AMS=2.445e-02
 Airlines Dest p=5: CCS=4.593e-02  AMS=2.904e-02
+[Airlines CRSArrTime] rows=10000000 distinct=2401 truths: F3=2.5155e+15 F4=5.52718e+19 F5=1.31904e+24
 Airlines CRSArrTime p=3: CCS=4.421e-02  AMS=8.980e-03
 Airlines CRSArrTime p=4: CCS=1.804e-01  AMS=1.265e-02
 Airlines CRSArrTime p=5: CCS=4.880e-01  AMS=2.110e-02
+[Airlines CRSDepTime] rows=10000000 distinct=2401 truths: F3=2.10731e+16 F4=1.7063e+21 F5=1.88826e+26
 Airlines CRSDepTime p=3: CCS=5.048e-02  AMS=2.373e-02
 Airlines CRSDepTime p=4: CCS=1.539e-01  AMS=4.632e-02
 Airlines CRSDepTime p=5: CCS=2.059e-01  AMS=6.626e-02
+[Kasandr userid] rows=15844717 distinct=291485 truths: F3=8.65818e+14 F4=3.88151e+19 F5=2.12833e+24
 Kasandr userid p=3: CCS=8.558e-02  AMS=9.520e-02
 Kasandr userid p=4: CCS=1.557e-01  AMS=1.223e-01
 Kasandr userid p=5: CCS=1.057e-01  AMS=1.425e-01
+[Kasandr category] rows=15844717 distinct=100572514 truths: F3=2.75045e+18 F4=2.02749e+24 F5=1.63963e+30
 Kasandr category p=3: CCS=2.617e-02  AMS=1.957e-02
 Kasandr category p=4: CCS=2.383e-02  AMS=2.339e-02
 Kasandr category p=5: CCS=2.317e-02  AMS=2.672e-02
+[Kasandr offerid] rows=15844717 distinct=2158859 truths: F3=2.35407e+15 F4=1.16064e+20 F5=5.99132e+24
 Kasandr offerid p=3: CCS=5.841e-02  AMS=4.515e-02
 Kasandr offerid p=4: CCS=7.210e-02  AMS=4.491e-02
 Kasandr offerid p=5: CCS=1.043e-01  AMS=4.621e-02
+wrote table03_perseed.csv
 EXP27_DONE

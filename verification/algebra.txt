@@ -1,0 +1,24 @@
+Eq. 4 passed 24 independent small cases (orders 2 through 7)
+Appendix B 3 1 0 1
+Appendix B 5 1 0 0 1
+Appendix B 7 1 0 0 0 1
+roots 1 mean = 2 var = 181/2 target = 181/2
+roots 2 mean = 2 var = 131/4 target = 131/4
+roots 3 mean = 2 var = 343/18 target = 343/18
+roots 4 mean = 2 var = 53/4 target = 53/4
+roots 5 mean = 2 var = 101/10 target = 101/10
+real 1 mean = 2 var = 1237/8 target = 1237/8
+real 2 mean = 2 var = 1495/16 target = 1495/16
+real 3 mean = 2 var = 599/8 target = 599/8
+real 4 mean = 2 var = 1055/16 target = 1055/16
+real 5 mean = 2 var = 12137/200 target = 12137/200
+Eq. 12 verified on 6 H,w pairs
+Remark 1 2076300 2999700
+three roles at width 1 expected & true: [9, 9, 9, 4, 1, 2, 2]
+three roles at width 2 expected & true: [9, 9, 9, 4, 1, 2, 2]
+three roles at width 3 expected & true: [9, 9, 9, 4, 1, 2, 2]
+three roles at width 4 expected & true: [9, 9, 9, 4, 1, 2, 2]
+join-tree example width 2 #bucket solutions {2}
+join-tree example width 3 #bucket solutions {3}
+join-tree example width 4 #bucket solutions {4}
+join-tree example width 5 #bucket solutions {5}
