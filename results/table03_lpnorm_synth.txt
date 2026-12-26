@@ -1,0 +1,14 @@
+=== synthetic F_p at equal stored bytes (CCS 256x6 = 24,576 B vs AMS 3,072 samples of 8 B), 10 reps, mean abs rel err ===
+uniform p=3: CCS=2.539e-01  AMS=6.822e-04
+uniform p=4: CCS=3.146e+00  AMS=1.026e-03
+uniform p=5: CCS=3.408e+01  AMS=1.370e-03
+zipf1.1 p=3: CCS=3.731e-03  AMS=3.116e-02
+zipf1.1 p=4: CCS=2.465e-03  AMS=3.503e-02
+zipf1.1 p=5: CCS=3.935e-03  AMS=3.673e-02
+zipf1.5 p=3: CCS=5.873e-04  AMS=1.695e-02
+zipf1.5 p=4: CCS=2.348e-04  AMS=1.835e-02
+zipf1.5 p=5: CCS=3.447e-04  AMS=1.882e-02
+mix p=3: CCS=7.060e-03  AMS=4.488e-02
+mix p=4: CCS=6.854e-03  AMS=4.685e-02
+mix p=5: CCS=1.340e-02  AMS=4.752e-02
+EXP28_DONE

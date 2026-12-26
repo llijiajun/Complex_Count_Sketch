@@ -1,0 +1,48 @@
+TPC-DS official query templates: 99
+
+distinct schema tables per query
+   1 tables:  3 queries
+   2 tables:  4 queries
+   3 tables: 15 queries
+   4 tables: 31 queries
+   5 tables: 19 queries
+   6 tables: 14 queries
+   7 tables:  9 queries
+   8 tables:  1 queries
+   9 tables:  2 queries
+  13 tables:  1 queries
+>=3 tables: 92
+>=5 tables: 46
+>=7 tables: 13
+max 13, median 4, mean 4.66
+
+>=3 fact tables in one query: 22
+>=6 fact tables in one query: 6
+>=3 distinct customer-key columns: 12
+>=3 distinct item-key columns: 18
+>=3 shared-dimension key columns (either): 25
+... and >=3 fact tables: 20
+
+queries with >=3 fact tables
+  q 4: tables=5 facts=3 joins=0 cust=3 item=0
+  q 5: tables=7 facts=6 joins=1 cust=0 item=2
+  q10: tables=7 facts=3 joins=0 cust=3 item=0
+  q14: tables=5 facts=3 joins=0 cust=0 item=3
+  q17: tables=6 facts=3 joins=0 cust=3 item=3
+  q23: tables=6 facts=3 joins=0 cust=3 item=3
+  q25: tables=6 facts=3 joins=0 cust=3 item=3
+  q29: tables=6 facts=3 joins=0 cust=3 item=3
+  q33: tables=6 facts=3 joins=0 cust=0 item=3
+  q35: tables=7 facts=3 joins=0 cust=3 item=0
+  q49: tables=6 facts=6 joins=3 cust=0 item=6
+  q56: tables=6 facts=3 joins=0 cust=0 item=3
+  q58: tables=5 facts=3 joins=0 cust=0 item=3
+  q60: tables=6 facts=3 joins=0 cust=0 item=3
+  q64: tables=13 facts=4 joins=0 cust=1 item=4
+  q69: tables=7 facts=3 joins=0 cust=3 item=0
+  q72: tables=9 facts=3 joins=10 cust=0 item=3
+  q75: tables=8 facts=6 joins=9 cust=0 item=6
+  q77: tables=9 facts=6 joins=2 cust=0 item=0
+  q78: tables=7 facts=6 joins=8 cust=3 item=6
+  q80: tables=7 facts=6 joins=3 cust=0 item=6
+  q83: tables=5 facts=3 joins=0 cust=0 item=3

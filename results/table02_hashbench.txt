@@ -1,0 +1,4 @@
+CCS 3-star      :   443.23 M items/s (median of 5)  hash calls/item = 2 (shared)
+per-edge 3-star :   537.28 M items/s (median of 5)  hash calls/item = 3
+CountSketch x3  :   632.72 M items/s (median of 5)  hash calls/item = 2 (independent)
+state checksums : CCS=-51148.6030 per-edge=-67220.0000 CSx3=12040.0000

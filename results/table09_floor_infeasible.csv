@@ -1,0 +1,5 @@
+star,p,J,Q,target_eps2J2_4,real_floor,verdict
+customer-5star,5,2.50091e+09,1.68261e+15,3.90909e+15,1.76435e+17,INFEASIBLE by floor
+customer-6star,6,1.75303e+09,2.05186e+15,1.9207e+15,NA,N/A: no admissible real multiplier at even p
+item-5star,5,6.97864e+12,1.51772e+22,3.04384e+22,1.59144e+24,INFEASIBLE by floor
+item-6star,6,5.39673e+13,1.14784e+24,1.8203e+24,NA,N/A: no admissible real multiplier at even p

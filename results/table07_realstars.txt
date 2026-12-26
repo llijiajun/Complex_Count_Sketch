@@ -1,0 +1,10 @@
+[ML userId aligned p=3] truth=2.11559e+12 CCS=0.05397 T-MCCS=0.05719 per-edge=0.02681 (med CCS=0.05124 TM=0.05295 PE=0.02995)
+[ML userId aligned p=4] truth=4.50373e+15 CCS=0.1458 T-MCCS=0.1581 per-edge=0.05188 (med CCS=0.1341 TM=0.1468 PE=0.0489)
+[ML userId aligned p=5] truth=1.12047e+19 CCS=0.2408 T-MCCS=0.2636 per-edge=0.06734 (med CCS=0.2371 TM=0.2823 PE=0.05226)
+[ML movieId aligned p=3] truth=4.56444e+14 CCS=0.02578 T-MCCS=0.02533 per-edge=0.02389 (med CCS=0.01907 TM=0.01828 PE=0.02327)
+[ML movieId aligned p=4] truth=2.2558e+18 CCS=0.07776 T-MCCS=0.08164 per-edge=0.03427 (med CCS=0.07562 TM=0.08602 PE=0.03717)
+[ML movieId aligned p=5] truth=1.04417e+22 CCS=0.1726 T-MCCS=0.1993 per-edge=0.06786 (med CCS=0.1355 TM=0.1905 PE=0.06793)
+[KAS category misaligned p=3] truth=1.87728e+10 CCS=0.6153 T-MCCS=0.5247 per-edge=0.3557 (med CCS=0.5431 TM=0.4393 PE=0.3696)
+[KAS category misaligned p=4] truth=6.01395e+11 CCS=15.21 T-MCCS=15.17 per-edge=6.803 (med CCS=13.05 TM=14.91 PE=6.974)
+[KAS category misaligned p=5] truth=7.87418e+14 CCS=7.274 T-MCCS=6.798 per-edge=2.324 (med CCS=6.145 TM=5.248 PE=1.753)
+EXP19_DONE

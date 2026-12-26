@@ -1,0 +1,6 @@
+# Table 6: one budget of 256 KB per column, d=64 rows, 24 families, N=2000000, D=10000
+zipf1.5 x zipf1.5 x zipf1.5    truth=4.844e+17  CCS=2.349e-04  T-MCCS=1.417e-04  real-3=1.010e+00  per-edge=1.178e-04
+uniform x zipf1.1 x zipf1.5    truth=6.254e+13  CCS=4.445e-01  T-MCCS=4.305e-01  real-3=9.309e-01  per-edge=3.584e-01
+uniform x uniform x uniform    truth=8.001e+10  CCS=7.269e-02  T-MCCS=7.671e-02  real-3=4.636e-02  per-edge=2.214e-02
+wrote table06_perfamily.csv
+TABLE6_DONE

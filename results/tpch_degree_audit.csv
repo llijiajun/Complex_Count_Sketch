@@ -1,0 +1,23 @@
+query,n_tables,max_same_key_degree,bridge,degrees
+1,1,0,False,{}
+2,5,2,True,"{""('nation', 'nationkey')"": [""nation"", ""supplier""], ""('partsupp', 'partkey')"": [""part"", ""partsupp""], ""('partsupp', 'suppkey')"": [""partsupp"", ""supplier""], ""('region', 'regionkey')"": [""nation"", ""region""]}"
+3,3,2,True,"{""('orders', 'custkey')"": [""customer"", ""orders""], ""('orders', 'orderkey')"": [""lineitem"", ""orders""]}"
+4,1,2,False,"{""('orders', 'orderkey')"": [""lineitem"", ""orders""]}"
+5,6,3,True,"{""('nation', 'nationkey')"": [""customer"", ""nation"", ""supplier""], ""('orders', 'custkey')"": [""customer"", ""orders""], ""('orders', 'orderkey')"": [""lineitem"", ""orders""], ""('region', 'regionkey')"": [""nation"", ""region""], ""('supplier', 'suppkey')"": [""lineitem"", ""supplier""]}"
+6,1,0,False,{}
+7,4,3,True,"{""('lineitem', 'orderkey')"": [""lineitem"", ""orders""], ""('lineitem', 'suppkey')"": [""lineitem"", ""supplier""], ""('nation', 'nationkey')"": [""customer"", ""nation"", ""supplier""], ""('orders', 'custkey')"": [""customer"", ""orders""]}"
+8,6,3,True,"{""('customer', 'custkey')"": [""customer"", ""orders""], ""('lineitem', 'partkey')"": [""lineitem"", ""part""], ""('lineitem', 'suppkey')"": [""lineitem"", ""supplier""], ""('nation', 'nationkey')"": [""customer"", ""nation"", ""supplier""], ""('orders', 'orderkey')"": [""lineitem"", ""orders""], ""('region', 'regionkey')"": [""nation"", ""region""]}"
+9,5,3,True,"{""('lineitem', 'orderkey')"": [""lineitem"", ""orders""], ""('lineitem', 'partkey')"": [""lineitem"", ""part"", ""partsupp""], ""('lineitem', 'suppkey')"": [""lineitem"", ""partsupp"", ""supplier""], ""('nation', 'nationkey')"": [""nation"", ""supplier""]}"
+10,4,2,True,"{""('nation', 'nationkey')"": [""customer"", ""nation""], ""('orders', 'custkey')"": [""customer"", ""orders""], ""('orders', 'orderkey')"": [""lineitem"", ""orders""]}"
+11,3,2,True,"{""('nation', 'nationkey')"": [""nation"", ""supplier""], ""('supplier', 'suppkey')"": [""partsupp"", ""supplier""]}"
+12,2,2,False,"{""('lineitem', 'orderkey')"": [""lineitem"", ""orders""]}"
+13,0,2,False,"{""('orders', 'custkey')"": [""customer"", ""orders""]}"
+14,2,2,False,"{""('part', 'partkey')"": [""lineitem"", ""part""]}"
+15,1,0,False,{}
+16,2,2,False,"{""('partsupp', 'partkey')"": [""part"", ""partsupp""]}"
+17,2,2,False,"{""('lineitem', 'partkey')"": [""lineitem"", ""part""]}"
+18,3,2,True,"{""('lineitem', 'orderkey')"": [""lineitem"", ""orders""], ""('orders', 'custkey')"": [""customer"", ""orders""]}"
+19,2,2,False,"{""('lineitem', 'partkey')"": [""lineitem"", ""part""]}"
+20,2,2,True,"{""('nation', 'nationkey')"": [""nation"", ""supplier""], ""('partsupp', 'partkey')"": [""lineitem"", ""partsupp""], ""('partsupp', 'suppkey')"": [""lineitem"", ""partsupp""]}"
+21,4,2,True,"{""('lineitem', 'orderkey')"": [""lineitem"", ""orders""], ""('lineitem', 'suppkey')"": [""lineitem"", ""supplier""], ""('nation', 'nationkey')"": [""nation"", ""supplier""]}"
+22,0,2,False,"{""('customer', 'custkey')"": [""customer"", ""orders""]}"

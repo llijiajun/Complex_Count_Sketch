@@ -1,0 +1,21 @@
+dataset,comparison,definition,ratio
+uniform,total_Gmean_over_CCSmedian,G-pre/mean / CCS-split/median,2.901
+uniform,alloc_at_mean,G-pre/mean / CCS-split/mean,5.536
+uniform,alloc_at_median,G-pre/median / CCS-split/median,3.249
+uniform,agg_at_G,G-pre/mean / G-pre/median,0.8929
+uniform,agg_at_CCS,CCS-split/mean / CCS-split/median,0.5239
+zipf1.1,total_Gmean_over_CCSmedian,G-pre/mean / CCS-split/median,11.92
+zipf1.1,alloc_at_mean,G-pre/mean / CCS-split/mean,2.762
+zipf1.1,alloc_at_median,G-pre/median / CCS-split/median,15.57
+zipf1.1,agg_at_G,G-pre/mean / G-pre/median,0.7655
+zipf1.1,agg_at_CCS,CCS-split/mean / CCS-split/median,4.316
+zipf1.5,total_Gmean_over_CCSmedian,G-pre/mean / CCS-split/median,116.8
+zipf1.5,alloc_at_mean,G-pre/mean / CCS-split/mean,8.742
+zipf1.5,alloc_at_median,G-pre/median / CCS-split/median,35.17
+zipf1.5,agg_at_G,G-pre/mean / G-pre/median,3.322
+zipf1.5,agg_at_CCS,CCS-split/mean / CCS-split/median,13.36
+MovieLens-movieId,total_Gmean_over_CCSmedian,G-pre/mean / CCS-split/median,2.585
+MovieLens-movieId,alloc_at_mean,G-pre/mean / CCS-split/mean,2.176
+MovieLens-movieId,alloc_at_median,G-pre/median / CCS-split/median,6.581
+MovieLens-movieId,agg_at_G,G-pre/mean / G-pre/median,0.3928
+MovieLens-movieId,agg_at_CCS,CCS-split/mean / CCS-split/median,1.188

@@ -1,0 +1,11 @@
+uniform      p=3: CCS=0.1004  Ganguly=0.05748  ratio CCS/Ganguly=1.75
+uniform      p=4: CCS=1.442  Ganguly=1.255  ratio CCS/Ganguly=1.15
+zipf1.1      p=3: CCS=0.001791  Ganguly=0.01145  ratio CCS/Ganguly=0.156
+zipf1.1      p=4: CCS=0.00166  Ganguly=0.01493  ratio CCS/Ganguly=0.111
+zipf1.5      p=3: CCS=0.000212  Ganguly=0.002822  ratio CCS/Ganguly=0.0751
+zipf1.5      p=4: CCS=4.5e-05  Ganguly=0.004721  ratio CCS/Ganguly=0.00953
+ML-userId    p=3: CCS=0.05442  Ganguly=0.0196  ratio CCS/Ganguly=2.78
+ML-userId    p=4: CCS=0.1224  Ganguly=0.04688  ratio CCS/Ganguly=2.61
+ML-movieId   p=3: CCS=0.02892  Ganguly=0.01673  ratio CCS/Ganguly=1.73
+ML-movieId   p=4: CCS=0.03943  Ganguly=0.02753  ratio CCS/Ganguly=1.43
+GANGULY_EQUAL_BYTES_DONE

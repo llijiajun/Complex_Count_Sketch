@@ -1,0 +1,18 @@
+E5b real-form check of thm:star-var(ii) (two-point multiplier)
+========================================================================
+moment check: E[sigma]=0 E[sigma^2]=0.5 E[sigma^3]=1 E[sigma^6]=11.125
+X = [0. 2. 0.]   Q = 4.0   (mu6-1)Q = 40.5
+
+w=1: enumerated Var[R] = 154.625
+w=2: enumerated Var[R] = 93.4375
+w=3: enumerated Var[R] = 74.875
+w=4: enumerated Var[R] = 65.9375
+w=5: enumerated Var[R] = 60.685
+
+fitted at w=1,2,3: c0=40.5  c1=97.625  c2=16.5
+  predict w=4: 65.9375  enumerated 65.9375  rel err 1.08e-15
+  predict w=5: 60.685  enumerated 60.685  rel err 4.10e-15
+T3 (90 placements) = 132   mu2^3 = 0.125   c2 closed = 16.5
+
+summary: fitted c0=40.5 = (mu6-1)Q = 40.5; fitted c1=97.625; fitted c2=16.5 = mu2^3*T3 = 16.5
+FORM MATCHES ENUMERATION

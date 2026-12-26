@@ -1,0 +1,7 @@
+# mode=chain  D1=64 D2=64 n_side=20000 n_bridge=4000 W=2048 d=32 trials=20
+distribution                 truth      CCS p=2     RealConv    CCS err   Real err
+uniform x uniform       3.9085e+08   3.9062e+08   3.9062e+08   0.010883   0.010883
+uniform x zipf1.1       2.2743e+09   2.2701e+09   2.2701e+09   0.005550   0.005550
+zipf1.1 x zipf1.1       1.4590e+10   1.4589e+10   1.4589e+10   0.001783   0.001783
+zipf1.1 x zipf1.5       3.2666e+10   3.2658e+10   3.2658e+10   0.000740   0.000740
+zipf1.5 x zipf1.5       7.3228e+10   7.3234e+10   7.3234e+10   0.000388   0.000388

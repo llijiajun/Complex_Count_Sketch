@@ -1,0 +1,44 @@
+query,structure,kind,budget_KB,truth,median_rel_err_CCS,median_rel_err_unaligned_control,note
+7,store_sales,single-fact+dim,NA,2880404,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+13,store_sales,single-fact+dim,NA,2880404,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+15,catalog_sales,single-fact+dim,NA,1441548,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+17,store_sales.item x catalog_sales.item,shared-key-2join,64,2.88847e+08,0.0169319,1.00304,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+17,store_sales.item x catalog_sales.item,shared-key-2join,256,2.88847e+08,0.00539415,0.998913,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+17,store_sales.item x catalog_sales.item,shared-key-2join,1024,2.88847e+08,0.004707,1.00089,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+17,store_sales.item x catalog_sales.item,shared-key-2join,4096,2.88847e+08,0.00212475,1.00005,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+18,catalog_sales,single-fact+dim,NA,1441548,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+19,store_sales,single-fact+dim,NA,2880404,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+22,inventory,single-fact+dim,NA,11745000,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+25,store_returns.item x catalog_sales.item,shared-key-2join,64,2.88053e+07,0.0194063,0.997413,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+25,store_returns.item x catalog_sales.item,shared-key-2join,256,2.88053e+07,0.00743269,0.997233,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+25,store_returns.item x catalog_sales.item,shared-key-2join,1024,2.88053e+07,0.00543341,0.99964,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+25,store_returns.item x catalog_sales.item,shared-key-2join,4096,2.88053e+07,0.00210584,1.00097,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+26,catalog_sales,single-fact+dim,NA,1441548,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+27,store_sales,single-fact+dim,NA,2880404,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+29,store_returns.customer x catalog_sales.customer_bill,shared-key-2join,64,3.97775e+06,0.0340763,1.00736,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+29,store_returns.customer x catalog_sales.customer_bill,shared-key-2join,256,3.97775e+06,0.0141037,1.00063,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+29,store_returns.customer x catalog_sales.customer_bill,shared-key-2join,1024,3.97775e+06,0.00432543,0.998776,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+29,store_returns.customer x catalog_sales.customer_bill,shared-key-2join,4096,3.97775e+06,0.00315932,1.0017,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+37,inventory.item x catalog_sales.item,shared-key-2join,64,1.17847e+09,0.0172358,1.00145,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+37,inventory.item x catalog_sales.item,shared-key-2join,256,1.17847e+09,0.0061606,0.999032,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+37,inventory.item x catalog_sales.item,shared-key-2join,1024,1.17847e+09,0.00497827,1.00181,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+37,inventory.item x catalog_sales.item,shared-key-2join,4096,1.17847e+09,0.00297915,1.00031,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+43,store_sales,single-fact+dim,NA,2880404,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+48,store_sales,single-fact+dim,NA,2880404,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+50,store_sales.item x store_returns.item,shared-key-2join,64,5.7869e+07,0.0116565,0.995095,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+50,store_sales.item x store_returns.item,shared-key-2join,256,5.7869e+07,0.00839884,1.00019,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+50,store_sales.item x store_returns.item,shared-key-2join,1024,5.7869e+07,0.00539618,1.00018,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+50,store_sales.item x store_returns.item,shared-key-2join,4096,5.7869e+07,0.00236182,1.00078,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+55,store_sales,single-fact+dim,NA,2880404,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+62,web_sales,single-fact+dim,NA,719384,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+82,inventory.item x store_sales.item,shared-key-2join,64,2.35539e+09,0.0181949,0.996674,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+82,inventory.item x store_sales.item,shared-key-2join,256,2.35539e+09,0.0158821,1.00015,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+82,inventory.item x store_sales.item,shared-key-2join,1024,2.35539e+09,0.00340432,0.999814,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+82,inventory.item x store_sales.item,shared-key-2join,4096,2.35539e+09,0.00166006,0.999653,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+84,store_returns,single-fact+dim,NA,287514,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+85,web_sales.item x web_returns.item,shared-key-2join,64,3.66476e+06,0.027801,0.993969,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+85,web_sales.item x web_returns.item,shared-key-2join,256,3.66476e+06,0.0133719,1.00229,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+85,web_sales.item x web_returns.item,shared-key-2join,1024,3.66476e+06,0.0043543,0.997452,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+85,web_sales.item x web_returns.item,shared-key-2join,4096,3.66476e+06,0.00322504,1.00106,CCS shared-root p=2 (==valid CS chain at p=2) vs unaligned-sign control
+91,catalog_returns,single-fact+dim,NA,144067,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"
+99,catalog_sales,single-fact+dim,NA,1441548,NA,NA,"degenerate: J=fact COUNT, dimension keys unique"

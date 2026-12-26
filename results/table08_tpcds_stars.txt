@@ -1,0 +1,25 @@
+loading TPC-DS columns (SF=1)...
+  parsed
+[customer 3-star ss-sr-cs] column profiles:
+  domain U=100000 distinct=90858 rows=2750652 peak=139 F3=5.219e+09
+  domain U=100000 distinct=86999 rows=277498 peak=17 F3=7.046e+06
+  domain U=100000 distinct=79641 rows=1434519 peak=90 F3=1.08e+09
+[customer 3-star ss-sr-cs] truth=1.47319e+08 CCS=0.3224 T-MCCS=0.3247 per-edge=0.09226 (med 0.3223/0.3116/0.06389)
+[customer 4-star ss-sr-cs-ws] column profiles:
+  domain U=100000 distinct=90858 rows=2750652 peak=139 F3=5.219e+09
+  domain U=100000 distinct=86999 rows=277498 peak=17 F3=7.046e+06
+  domain U=100000 distinct=79641 rows=1434519 peak=90 F3=1.08e+09
+  domain U=100000 distinct=45161 rows=719217 peak=74 F3=3.477e+08
+[customer 4-star ss-sr-cs-ws] truth=1.05579e+09 CCS=12.22 T-MCCS=12.59 per-edge=2.753 (med 7.884/8.751/2.747)
+[item 3-star ss-sr-cs] column profiles:
+  domain U=18000 distinct=18000 rows=2880404 peak=384 F3=1.409e+11
+  domain U=18000 distinct=17996 rows=287514 peak=51 F3=1.552e+08
+  domain U=18000 distinct=18000 rows=1441548 peak=208 F3=1.783e+10
+[item 3-star ss-sr-cs] truth=6.96288e+09 CCS=0.08592 T-MCCS=0.08573 per-edge=0.0286 (med 0.05837/0.06315/0.0264)
+[item 4-star ss-sr-cr-wr] column profiles:
+  domain U=18000 distinct=18000 rows=2880404 peak=384 F3=1.409e+11
+  domain U=18000 distinct=17996 rows=287514 peak=51 F3=1.552e+08
+  domain U=18000 distinct=17862 rows=144067 peak=33 F3=2.172e+07
+  domain U=18000 distinct=17029 rows=71763 peak=19 F3=3.308e+06
+[item 4-star ss-sr-cr-wr] truth=4.7195e+09 CCS=0.9656 T-MCCS=0.9778 per-edge=0.1127 (med 0.9493/0.921/0.06195)
+EXP25_DONE

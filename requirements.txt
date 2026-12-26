@@ -1,0 +1,5 @@
+numpy>=1.24,<2          # registered runs used 1.26.4
+scipy>=1.11             # E8a linear program (HiGHS)
+sympy>=1.12             # E8a exact 50-digit verification
+pandas>=2.0             # TPC-DS flat-file column loaders
+matplotlib>=3.7         # Figure 2 regeneration
